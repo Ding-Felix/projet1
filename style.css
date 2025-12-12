@@ -1,0 +1,78 @@
+.logo{
+    background-color: orange;
+}
+
+.logo-size{
+    width: 200px;
+    height: 50px;
+}
+
+.photo-size{
+    width: 30%;
+    height: 30%;
+}
+.navbar{
+    background-color: darkgray;
+    color: white;
+    flex: 1;
+}
+
+.photo{
+    background-color: green;
+    color: white;
+}
+
+aside{
+    background-color: salmon;
+}
+
+
+.sec{
+    background-color: gold;
+    color: white;
+}
+
+.sec1{
+    background-color: white;
+}
+
+p{
+    color: gray;
+}
+
+.form-control, .form-control, .form-control{
+    background-color: darkgray;
+    color:white;
+}
+
+.form-control::placeholder, .form-control::placeholder{
+    color: white;
+}
+
+.nav-link:hover {
+    color: red;
+}
+
+.pub-zone{
+    background-image: url("../images/pub.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.accordion-header {
+    cursor: pointer;
+    user-select: none;
+}
+
+.accordion-content {
+    display: none;
+    overflow: hidden;
+}
+
+.accordion-content.active {
+    display: block;
+}
+
+footer{
+    background-color: gray;
+}
